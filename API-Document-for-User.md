@@ -63,11 +63,12 @@ request.headers['Authorization'] = "Token token=#{auth_token}"
 
 ## 获取用户信息
 
+example: http://112.74.107.202/api/users/1
+
 ```
 path: /api/users/#{id}
 method: get
 params: id
-example: http://112.74.107.202/api/users/1
 
 response:
 {
