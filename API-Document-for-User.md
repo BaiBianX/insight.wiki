@@ -20,6 +20,10 @@ response:
     "id": 1,
     "mobile": "13000000000",
     "nickname": "普通用户", # 默认为 普通用户
+    "gender": "male", # male/female
+    "experience": ["经验", "人生"],
+    "educations": [],
+    "locations": [],
     "created_at": "2017-03-30T17:54:20.163Z",
     "updated_at": "2017-03-30T17:54:20.163Z"
   }
@@ -46,6 +50,10 @@ response:
     "id": 1,
     "mobile": "13000000000",
     "nickname": "普通用户",
+    "gender": "male", # male/female
+    "experience": ["经验", "人生"],
+    "educations": [],
+    "locations": [],
     "auth_token": "xxxx", # 用于验证
     "created_at": "2017-03-30T17:54:20.163Z",
     "updated_at": "2017-03-30T17:55:13.815Z"
@@ -75,6 +83,44 @@ response:
   "user": {
     "id": 1,
     "mobile": "13000000000",
+    "gender": "male", # male/female
+    "experience": ["经验", "人生"],
+    "educations": [],
+    "locations": [],
+    "nickname": "普通用户", # 默认为 普通用户
+    "created_at": "2017-03-30T17:54:20.163Z",
+    "updated_at": "2017-03-30T17:54:20.163Z"
+  }
+}
+```
+
+### 更新用户信息
+
+```
+path: /api/users/#{id}
+method: PUT
+params: 参数都是可选的，字段存在就会更新
+{
+  "user": {
+    "mobile": "13000000000",
+    "gender": "male", # male/female
+    "experience": ["经验", "人生"],
+    "educations": [],
+    "locations": [],
+    "nickname": "普通用户", # 默认为 普通用户
+  }
+}
+
+
+response:
+{
+  "user": {
+    "id": 1,
+    "mobile": "13000000000",
+    "gender": "male", # male/female
+    "experience": ["经验", "人生"],
+    "educations": [],
+    "locations": [],
     "nickname": "普通用户", # 默认为 普通用户
     "created_at": "2017-03-30T17:54:20.163Z",
     "updated_at": "2017-03-30T17:54:20.163Z"
