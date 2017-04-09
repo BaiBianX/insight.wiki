@@ -94,7 +94,7 @@ response:
 }
 ```
 
-### 更新用户信息
+## 更新用户信息
 
 ```
 path: /api/users/#{id}
