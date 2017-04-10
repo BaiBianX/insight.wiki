@@ -24,6 +24,7 @@ response:
     "experience": ["经验", "人生"],
     "educations": [],
     "locations": [],
+    "birthday": 1491835565, # default Time.now
     "created_at": "2017-03-30T17:54:20.163Z",
     "updated_at": "2017-03-30T17:54:20.163Z"
   }
@@ -54,6 +55,7 @@ response:
     "experience": ["经验", "人生"],
     "educations": [],
     "locations": [],
+    "birthday": 1491835565,
     "auth_token": "xxxx", # 用于验证
     "created_at": "2017-03-30T17:54:20.163Z",
     "updated_at": "2017-03-30T17:55:13.815Z"
@@ -87,6 +89,7 @@ response:
     "experience": ["经验", "人生"],
     "educations": [],
     "locations": [],
+    "birthday": 1491835565,
     "nickname": "普通用户", # 默认为 普通用户
     "created_at": "2017-03-30T17:54:20.163Z",
     "updated_at": "2017-03-30T17:54:20.163Z"
@@ -108,6 +111,7 @@ params: 参数都是可选的，字段存在就会更新
     "educations": [],
     "locations": [],
     "nickname": "普通用户", # 默认为 普通用户
+    "birthday": 1491835565 # Unix timestamp
   }
 }
 
