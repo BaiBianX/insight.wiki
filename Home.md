@@ -1,1 +1,1 @@
-Welcome to the insight wiki!
+项目 BaseURL：http://112.74.107.202
